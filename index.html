@@ -146,6 +146,20 @@
             <div class="planet-cards-grid" id="planetCardsGrid">
               <!-- Renderizado dinámico desde app.js -->
             </div>
+
+            <!-- ANIMACIÓN 1 INTEGRADA (PREGUNTA 3) -->
+            <div class="iip-media-card" aria-label="Animación interactiva de órbitas planetarias">
+              <div class="iip-media-header">
+                <span class="iip-badge">🎞️ Animación Vectorial 1 (SVG)</span>
+                <h3>Órbitas Diferenciadas de los Planetas Interiores</h3>
+              </div>
+              <p class="iip-media-desc">Visualización vectorial animada del movimiento orbital alrededor del Sol para Mercurio, Venus, Tierra con su Luna y Marte.</p>
+              <div class="iip-anim-frame">
+                <object type="image/svg+xml" data="media/anim1_sistema_solar.svg" class="iip-svg-anim" aria-label="Animación del Sistema Solar">
+                  <img src="media/anim1_sistema_solar.gif" alt="Animación de órbitas del Sistema Solar" class="iip-svg-anim">
+                </object>
+              </div>
+            </div>
           </article>
 
           <!-- ================================================= -->
@@ -217,6 +231,80 @@
                   <button class="btn-tag" data-val="22.1">Menguante (22.1d)</button>
                 </div>
                 <p class="phase-quick-desc" id="eclipseStatus">Arrastra el deslizador para apreciar la curvatura del terminador elíptico y el relieve de mares y cráteres.</p>
+              </div>
+            </div>
+
+            <!-- ============================================= -->
+            <!-- SUBTEMA 3.1: AUDIO DIGITALIZADO + TEXTO (P1)  -->
+            <!-- ============================================= -->
+            <div class="iip-media-card iip-audio-sync-card" aria-label="Audio digitalizado sincronizado con texto del Subtema 3.1">
+              <div class="iip-media-header">
+                <span class="iip-badge">🎙️ Audio Digitalizado • Subtema 3.1</span>
+                <h3>Narración Sincronizada: Las Cuatro Fases Lunares y el Ciclo de 29,5 Días</h3>
+              </div>
+              <div class="iip-audio-sync-grid">
+                <div class="iip-audio-player-col">
+                  <p class="iip-audio-hint">Escucha la explicación grabada y editada en Audacity mientras lees el texto del subtema:</p>
+                  <audio controls preload="metadata" class="iip-audio-player" aria-label="Reproductor de narración del Subtema 3.1">
+                    <source src="media/subtema_3_1_fases_lunares.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio HTML5.
+                  </audio>
+                  <div class="iip-meta-pills">
+                    <span>Formato: MP3 (48 kHz • Mono)</span>
+                    <span>Duración: 0:49</span>
+                    <span>Herramienta: Audacity 4</span>
+                  </div>
+                </div>
+                <div class="iip-audio-transcript-col">
+                  <h4>Texto del Subtema 3.1 (Lectura Simultánea)</h4>
+                  <p>Aunque la Luna brilla en el cielo nocturno, no produce luz propia, sino que refleja la luz del Sol. A medida que orbita alrededor de la Tierra, cambia la porción iluminada que podemos observar desde nuestro planeta.</p>
+                  <p>El ciclo sinódico de 29,5 días comienza con la <strong>Luna Nueva</strong>, continúa con el <strong>Cuarto Creciente</strong> a los siete días, alcanza la <strong>Luna Llena</strong> al día catorce y concluye en el <strong>Cuarto Menguante</strong> hasta reiniciar el ciclo.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============================================= -->
+            <!-- VIDEO EDUCATIVO DEL TEMA 3 (PREGUNTA 2)       -->
+            <!-- ============================================= -->
+            <div class="iip-media-card" aria-label="Video educativo del Tema 3: La Luna y sus Fases">
+              <div class="iip-media-header">
+                <span class="iip-badge">🎬 Video Educativo (4:00 min)</span>
+                <h3>Película Didáctica: Tema 3 — La Luna y sus Fases</h3>
+              </div>
+              <p class="iip-media-desc">Video multimedia producido en Shotcut con presentación del tutor en fondo transparente (Chroma Key), pies de texto explicativos, transiciones y animaciones astronómicas.</p>
+              <div class="iip-video-wrapper">
+                <video controls preload="metadata" class="iip-video-player" aria-label="Video educativo de 4 minutos sobre La Luna y sus Fases">
+                  <source src="media/video_tema3_astroedu.mp4" type="video/mp4">
+                  Tu navegador no soporta reproducción de video MP4.
+                </video>
+              </div>
+            </div>
+
+            <!-- ============================================= -->
+            <!-- ANIMACIONES 2 Y 4 INTEGRADAS (PREGUNTA 3)     -->
+            <!-- ============================================= -->
+            <div class="iip-anim-two-col">
+              <div class="iip-media-card">
+                <div class="iip-media-header">
+                  <span class="iip-badge">🎞️ Animación 2 (SVG)</span>
+                  <h3>Ciclo Sinódico de Fases Lunares</h3>
+                </div>
+                <div class="iip-anim-frame">
+                  <object type="image/svg+xml" data="media/anim2_fases_lunares.svg" class="iip-svg-anim" aria-label="Animación de Fases Lunares">
+                    <img src="media/anim2_fases_lunares.gif" alt="Animación del ciclo lunar" class="iip-svg-anim">
+                  </object>
+                </div>
+              </div>
+              <div class="iip-media-card">
+                <div class="iip-media-header">
+                  <span class="iip-badge">🎞️ Animación 4 (SVG)</span>
+                  <h3>Simulación de Eclipse Solar Total</h3>
+                </div>
+                <div class="iip-anim-frame">
+                  <object type="image/svg+xml" data="media/anim4_eclipse_solar.svg" class="iip-svg-anim" aria-label="Animación de Eclipse Solar Total">
+                    <img src="media/anim4_eclipse_solar.gif" alt="Animación de eclipse solar total" class="iip-svg-anim">
+                  </object>
+                </div>
               </div>
             </div>
 
@@ -380,6 +468,20 @@
                   <h4>4. Cola de Polvo (Curvada)</h4>
                   <p>Partículas micrométricas de silicato desprendidas por la coma, curvadas a lo largo de la trayectoria orbital por la presión de radiación solar.</p>
                 </div>
+              </div>
+            </div>
+
+            <!-- ANIMACIÓN 3 INTEGRADA (PREGUNTA 3) -->
+            <div class="iip-media-card" aria-label="Animación de lluvia de meteoros Perseidas">
+              <div class="iip-media-header">
+                <span class="iip-badge">🎞️ Animación Vectorial 3 (SVG)</span>
+                <h3>Lluvia de Meteoros Perseidas y Radiante en Perseo</h3>
+              </div>
+              <p class="iip-media-desc">Animación vectorial del radiante en la constelación de Perseo y las estelas luminosas de ionización atmosférica producidas por partículas cometarias.</p>
+              <div class="iip-anim-frame">
+                <object type="image/svg+xml" data="media/anim3_lluvia_meteoros.svg" class="iip-svg-anim" aria-label="Animación de lluvia de meteoros Perseidas">
+                  <img src="media/anim3_lluvia_meteoros.gif" alt="Animación de lluvia de meteoros" class="iip-svg-anim">
+                </object>
               </div>
             </div>
 

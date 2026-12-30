@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="coronaGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#fde047" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="solDisk" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="75%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cielo que oscurece en la totalidad -->
+  <rect width="800" height="500" fill="#0c1d3d">
+    <animate attributeName="fill" values="#0c1d3d;#020617;#020617;#0c1d3d" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold">AstroEdu — Animación 4: Simulación de Eclipse Solar Total</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Tránsito lunar, aparición de la corona solar y efecto anillo de diamante (Tema 3)</text>
+
+  <!-- Corona solar que brilla en la totalidad -->
+  <circle cx="400" cy="260" r="145" fill="url(#coronaGrad)">
+    <animate attributeName="opacity" values="0.15;1;1;0.15" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="125;155;150;125" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Disco solar -->
+  <circle cx="400" cy="260" r="76" fill="url(#solDisk)"/>
+
+  <!-- Disco lunar desplazandose frente al Sol -->
+  <circle cx="240" cy="260" r="75" fill="#020617">
+    <animate attributeName="cx" values="230;400;400;570" keyTimes="0;0.42;0.58;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Destello Anillo de Diamante -->
+  <circle cx="474" cy="260" r="14" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.36;0.41;0.47;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="400" y="430" text-anchor="middle" fill="#fcd34d" font-family="Segoe UI, Arial" font-size="13" font-weight="bold">Contacto inicial → Totalidad (Corona Solar) → Contacto final</text>
+  <text x="400" y="485" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="11">Archivo vectorial animado editable (SVG/SMIL) — Klever López • Interfaces y Multimedia ESPE</text>
+</svg>

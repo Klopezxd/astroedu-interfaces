@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b1c"/>
+      <stop offset="100%" stop-color="#111c38"/>
+    </linearGradient>
+    <radialGradient id="earthG" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="60%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <clipPath id="moonClip">
+      <circle cx="610" cy="255" r="65"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold">AstroEdu — Animación 2: Ciclo Sinódico de las Fases Lunares</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Relación orbital Tierra–Luna (izquierda) y fase visible desde la Tierra (derecha)</text>
+
+  <!-- Rayos solares desde la izquierda -->
+  <g stroke="#facc15" stroke-width="2" opacity="0.65">
+    <line x1="25" y1="150" x2="85" y2="150"/><line x1="25" y1="210" x2="85" y2="210"/>
+    <line x1="25" y1="270" x2="85" y2="270"/><line x1="25" y1="330" x2="85" y2="330"/>
+  </g>
+  <text x="55" y="130" text-anchor="middle" fill="#fde047" font-family="Segoe UI, Arial" font-size="12" font-weight="bold">Luz Solar →</text>
+
+  <!-- Orbita lunar -->
+  <circle cx="265" cy="255" r="125" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Tierra central -->
+  <circle cx="265" cy="255" r="34" fill="url(#earthG)"/>
+  <path d="M250,242 Q265,235 276,248 Q268,262 252,258 Z" fill="#22c55e" opacity="0.75"/>
+  <text x="265" y="308" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial" font-size="12" font-weight="bold">Tierra</text>
+
+  <!-- Etiquetas de las 4 posiciones -->
+  <text x="140" y="242" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Luna Nueva</text>
+  <text x="265" y="118" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Cuarto Creciente</text>
+  <text x="392" y="242" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Luna Llena</text>
+  <text x="265" y="400" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Cuarto Menguante</text>
+
+  <!-- Luna orbitando -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="180 265 255" to="540 265 255" dur="8s" repeatCount="indefinite"/>
+    <circle cx="390" cy="255" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+
+  <!-- Panel derecho: Vista ampliada de la fase lunar -->
+  <rect x="495" y="125" width="230" height="265" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="610" y="152" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="13" font-weight="bold">Vista desde la Tierra</text>
+
+  <!-- Disco lunar iluminado + sombra animada -->
+  <circle cx="610" cy="255" r="65" fill="#f1f5f9"/>
+  <circle cx="590" cy="235" r="11" fill="#cbd5e1" opacity="0.6"/>
+  <circle cx="635" cy="272" r="16" fill="#cbd5e1" opacity="0.5"/>
+  <circle cx="622" cy="222" r="7" fill="#cbd5e1" opacity="0.5"/>
+  <g clip-path="url(#moonClip)">
+    <circle cx="610" cy="255" r="66" fill="#0b1120" opacity="0.92">
+      <animate attributeName="cx" values="610;530;470;610;750;690;610" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="610" cy="255" r="65" fill="none" stroke="#64748b" stroke-width="1.5"/>
+  <text x="610" y="352" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial" font-size="12">Ciclo continuo: 29,5 días</text>
+  <text x="610" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="11">Nueva → Creciente → Llena → Menguante</text>
+
+  <text x="400" y="485" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="11">Archivo vectorial animado editable (SVG/SMIL) — Klever López • Interfaces y Multimedia ESPE</text>
+</svg>
